@@ -42,10 +42,27 @@ def discord_payload(stories: list[Story], date: str, now: datetime, mode: str) -
     return payload
 
 
+def quiet_day_payload(date: str, lookback_hours: int, source_health: dict) -> dict:
+    """A scoped daily check-in, never a claim that the world has no AI news."""
+    ok, total = source_health["successful"], source_health["total"]
+    coverage = f"{ok}/{total} configured sources checked · {lookback_hours}-hour selection window."
+    if source_health["failed"]:
+        coverage += " Some sources were unavailable; coverage is incomplete."
+    return {
+        "username": "INIT Daily",
+        "content": f"**INIT:// DAILY**  /  {date}\n-# Daily check-in",
+        "embeds": [{"title": "No new qualifying updates", "color": 0xB8F36B,
+                    "description": "No new stories met the briefing's selection checks in the sources checked. Previously covered stories are not repeated.",
+                    "fields": [{"name": "Coverage", "value": coverage, "inline": False}],
+                    "footer": {"text": "INIT:// · Quiet-day check-in"}}],
+        "allowed_mentions": {"parse": []}, "flags": 4096,
+    }
+
+
 def markdown_preview(payload: dict) -> str:
     lines = [payload["content"], ""]
     for embed in payload["embeds"]:
+        footer = f"[{embed['footer']['text']}]({embed['url']})" if embed.get("url") else embed["footer"]["text"]
         lines.extend([f"### {embed['title']}", embed["description"], "",
-                      f"**{embed['fields'][0]['name']}**  {embed['fields'][0]['value']}",
-                      f"[{embed['footer']['text']}]({embed['url']})", ""])
+                      f"**{embed['fields'][0]['name']}**  {embed['fields'][0]['value']}", footer, ""])
     return "\n".join(lines)

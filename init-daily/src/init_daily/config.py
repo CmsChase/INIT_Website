@@ -44,6 +44,8 @@ class Settings:
     verify_selected: bool = False
     verification_max_requests: int = 12
     verification_timeout: int = 8
+    editorial_review_slots: int = 0
+    publish_quiet_day_status: bool = False
 
 
 def load_settings(path: Path) -> Settings:
@@ -77,6 +79,9 @@ def load_settings(path: Path) -> Settings:
         raise ValueError("Invalid selected-story verification settings")
     if not 1 <= settings.min_stories <= settings.max_stories <= 5:
         raise ValueError("Story count must satisfy 1 <= minimum <= maximum <= 5")
+    if (type(settings.editorial_review_slots) is not int or not 0 <= settings.editorial_review_slots <= 4
+            or not isinstance(settings.publish_quiet_day_status, bool)):
+        raise ValueError("Invalid editorial review or quiet-day settings")
     if not (settings.max_stories <= settings.candidate_limit <= 40):
         raise ValueError("candidate_limit must be between max_stories and 40")
     if not (1 <= settings.lookback_hours <= 168 and 1 <= settings.max_per_source <= 5

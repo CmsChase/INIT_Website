@@ -3,7 +3,7 @@ from datetime import datetime
 import re
 
 from .config import Settings
-from .editorial import assess, candidate_record, companies
+from .editorial import assess, candidate_record, companies, review_eligible
 from .models import Article, Story, canonical_url, is_research, same_story
 
 RELEVANCE = {
@@ -35,7 +35,7 @@ def shortlist(articles: list[Article], previous: list[dict], settings: Settings,
     ranked = sorted(articles, key=lambda a: (a.source_tier != "official", -score(a, now)[0], a.url))
     unique = []
     for article in ranked:
-        if score(article, now)[0] < settings.min_score:
+        if score(article, now)[0] < settings.min_score and not (settings.editorial_review_slots and review_eligible(article, now)):
             record(article, "below_threshold")
             continue
         if any(article.id == p["id"] or canonical_url(article.url) == p.get("primary_url")
@@ -46,11 +46,16 @@ def shortlist(articles: list[Article], previous: list[dict], settings: Settings,
             record(article, "duplicate_in_run")
             continue
         unique.append(article)
-    ranked = sorted(unique, key=lambda a: (-score(a, now)[0], a.source_tier != "official", a.url))
+    ranked = sorted(unique, key=lambda a: (score(a, now)[0] < settings.min_score, -score(a, now)[0], a.source_tier != "official", a.url))
     result, counts = [], Counter()
+    reviews = 0
     # Limit each feed's influence before the paid model sees candidates.
     source_cap = max(settings.max_per_source, 4)
     for article in ranked:
+        review = score(article, now)[0] < settings.min_score
+        if review and reviews >= settings.editorial_review_slots:
+            record(article, "review_limit")
+            continue
         if counts[article.source_id] >= source_cap:
             record(article, "source_cap")
             continue
@@ -58,7 +63,8 @@ def shortlist(articles: list[Article], previous: list[dict], settings: Settings,
             record(article, "candidate_limit")
             continue
         result.append(article)
-        record(article, "shortlisted")
+        record(article, "shortlisted_for_review" if review else "shortlisted")
+        reviews += int(review)
         counts[article.source_id] += 1
     if audit is not None:
         audit.update(counts=dict(Counter(r["decision"] for r in records)), articles=records)
@@ -85,7 +91,10 @@ def fallback_story(article: Article, now: datetime) -> Story:
 def fallback(candidates: list[Article], settings: Settings, now: datetime) -> list[Story]:
     stories, counts, company_counts = [], Counter(), Counter()
     research_count = 0
-    remaining = list(candidates)
+    # Borderline headlines need an explicit AI editorial choice. A missing or
+    # failed API must never promote them through the free fallback.
+    remaining = [a for a in candidates if not (settings.editorial_review_slots and score(a, now)[0] < settings.min_score
+                                               and review_eligible(a, now))]
     while remaining:
         # A small tie preference, never a company quota: a clearly bigger second
         # announcement still outranks a less significant competitor's story.

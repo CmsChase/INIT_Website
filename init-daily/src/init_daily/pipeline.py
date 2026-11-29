@@ -12,7 +12,7 @@ from .collect import collect, parse_feed
 from .config import Settings
 from .editorial import candidate_record
 from .models import is_research
-from .formatting import discord_payload, markdown_preview
+from .formatting import discord_payload, markdown_preview, quiet_day_payload
 from .history import History, HistoryError
 from .processing import process
 from .publishing import publish, validate_webhook
@@ -58,6 +58,35 @@ def run_pipeline(settings: Settings, history: History, client: httpx.Client, now
         report["status"] = "already_published"
         write_outputs(settings.output_dir, report)
         return report
+
+    def complete(payload: dict, stories: list, briefing_type: str) -> dict:
+        if fixture:
+            payload["content"] = "**OFFLINE DEMO · SYNTHETIC DATA**\n" + payload["content"]
+        report.update(status="preview", briefing_type=briefing_type)
+        write_outputs(settings.output_dir, report, payload)
+        if send:
+            if target:
+                delay = (target - datetime.now(timezone.utc)).total_seconds()
+                if delay > 0:
+                    log.info("Briefing prepared. Waiting %.1f seconds for scheduled delivery at %s", delay, target.isoformat())
+                    sleep(delay)
+            publication_id = history.reserve(date, stories, payload)
+            report.update(status="reserved", publication_id=publication_id)
+            write_outputs(settings.output_dir, report, payload)
+            message_id = publish(client, webhook, payload)
+            history.resolve(publication_id, "sent", message_id)
+            report.update(status="published", message_id=message_id,
+                          published_at=datetime.now(local_now.tzinfo).isoformat())
+            write_outputs(settings.output_dir, report, payload)
+        return report
+
+    def no_update(reason: str) -> dict:
+        report["quiet_reason"] = reason
+        if settings.publish_quiet_day_status:
+            return complete(quiet_day_payload(date, settings.lookback_hours, report["source_health"]), [], "no_update")
+        report["status"] = "insufficient_news"
+        write_outputs(settings.output_dir, report)
+        return report
     if fixture:
         articles, source_report = [], {}
         for source in settings.sources:
@@ -68,6 +97,9 @@ def run_pipeline(settings: Settings, history: History, client: httpx.Client, now
     else:
         articles, source_report = collect(client, settings, now)
     report.update(collected=len(articles), sources=source_report)
+    report["source_health"] = {"total": len(source_report),
+                               "successful": sum(s["status"] in {"ok", "fixture"} for s in source_report.values()),
+                               "failed": sum(s["status"] == "failed" for s in source_report.values())}
     previous = history.previous_stories()
     selection_audit = {}
     candidates = shortlist(articles, previous, settings, now, audit=selection_audit)
@@ -78,13 +110,18 @@ def run_pipeline(settings: Settings, history: History, client: httpx.Client, now
     (settings.output_dir / "selection.json").write_text(json.dumps(selection_audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     report["editorial"] = {"profile": "mainstream_ai_industry", "candidate_standalone_research": sum(is_research(a) for a in candidates),
                            "filter_counts": selection_audit["counts"]}
-    # Avoid a paid call when diversity/minimum requirements cannot be met.
-    if len(fallback(candidates, settings, now)) < settings.min_stories:
-        report["status"] = "insufficient_news"
-        write_outputs(settings.output_dir, report)
-        log.info("Fewer than %s eligible stories; skipping today's message", settings.min_stories)
-        return report
+    # Review-only candidates need the same single AI request, even when the
+    # keyword fallback would find no news. They are never free-fallback filler.
+    if len(fallback(candidates, settings, now)) < settings.min_stories and not (api_key and len(candidates) >= settings.min_stories):
+        return no_update("no_new_qualified_candidates")
     stories, ai_report = process(client, candidates, settings, now, api_key)
+    if not stories:
+        report["processing"] = ai_report
+        if ai_report["mode"] == "fallback" and ai_report.get("reason") != "no_api_key":
+            report["status"] = "processing_unavailable"
+            write_outputs(settings.output_dir, report)
+            return report
+        return no_update("no_significant_news_selected")
     if settings.verify_selected and not fixture:
         from .verification import verify_selected
         # Prefer directly verifiable primary candidates among replacements, then
@@ -108,26 +145,8 @@ def run_pipeline(settings: Settings, history: History, client: httpx.Client, now
             report["status"] = "insufficient_verified_news"
             log.warning("Only %s stories passed source-body checks; no Discord message prepared", len(stories))
         else:
-            report["status"] = "insufficient_news"
+            return no_update("too_few_qualifying_stories")
         write_outputs(settings.output_dir, report)
         return report
     payload = discord_payload(stories, date, now, ai_report["mode"])
-    if fixture:
-        payload["content"] = "**OFFLINE DEMO · SYNTHETIC DATA**\n" + payload["content"]
-    report["status"] = "preview"
-    write_outputs(settings.output_dir, report, payload)
-    if send:
-        if target:
-            delay = (target - datetime.now(timezone.utc)).total_seconds()
-            if delay > 0:
-                log.info("Briefing prepared. Waiting %.1f seconds for scheduled delivery at %s", delay, target.isoformat())
-                sleep(delay)
-        publication_id = history.reserve(date, stories, payload)
-        report.update(status="reserved", publication_id=publication_id)
-        write_outputs(settings.output_dir, report, payload)
-        message_id = publish(client, webhook, payload)
-        published_at = datetime.now(local_now.tzinfo).isoformat()
-        history.resolve(publication_id, "sent", message_id)
-        report.update(status="published", message_id=message_id, published_at=published_at)
-        write_outputs(settings.output_dir, report, payload)
-    return report
+    return complete(payload, stories, "news")

@@ -1,8 +1,21 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { readFileSync } from "node:fs";
 import worker from "./worker.mjs";
 
 const daily = { cron: "5 1 * * *" };
+
+test("09:25 recovery dispatch is live only when enabled and both crons are configured", async (t) => {
+  const dispatch = t.mock.method(globalThis, "fetch", async () => Response.json({ workflow_run_id: 123 }));
+  t.mock.method(console, "log", () => {});
+  const cron = "25 1 * * *";
+  for (const live of [undefined, "true"]) {
+    await worker.scheduled({cron}, {GITHUB_DISPATCH_TOKEN:"mock-token", LIVE_PUBLISH:live});
+  }
+  assert.deepEqual(dispatch.mock.calls.map(c => JSON.parse(c.arguments[1].body).inputs.dry_run), [true,false]);
+  const config = readFileSync(new URL("./wrangler.toml",import.meta.url),"utf8");
+  assert.match(config, /crons = \["5 1 \* \* \*", "25 1 \* \* \*"\]/);
+});
 
 test("dispatch targets INIT Daily on main and previews unless live is explicitly enabled", async (t) => {
   const dispatch = t.mock.method(globalThis, "fetch", async () => Response.json({ workflow_run_id: 123 }));

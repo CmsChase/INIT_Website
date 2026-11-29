@@ -172,9 +172,10 @@ class QuietDayTests(unittest.TestCase):
                 report = run_pipeline(settings, history, client, NOW)
             self.assertTrue(report["already_published_today"])
             self.assertFalse(report["publishing_requested"])
-            self.assertEqual(report["status"], "insufficient_news")
+            self.assertEqual(report["status"], "preview")
+            self.assertEqual(report["briefing_type"], "no_update")
             self.assertEqual(report["editorial"]["filter_counts"], {"already_published": 1})
-            self.assertIsNone(json.loads((settings.output_dir / "discord.json").read_text()))
+            self.assertIn("No new qualifying updates", (settings.output_dir / "briefing.md").read_text(encoding="utf-8"))
             self.assertEqual(settings.history_path.read_bytes(), before)
 
 

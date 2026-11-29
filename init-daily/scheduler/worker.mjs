@@ -1,5 +1,7 @@
 const dispatchUrl = "https://api.github.com/repos/CmsChase/INIT_Website/actions/workflows/init-daily.yml/dispatches";
-const dailyCron = "5 1 * * *";
+// The second dispatch is a bounded recovery attempt. The durable publication
+// ledger exits before collection/AI when the first run already delivered.
+const dailyCrons = new Set(["5 1 * * *", "25 1 * * *"]);
 
 export default {
   async scheduled(event, env) {
@@ -7,7 +9,7 @@ export default {
     // only that one invocation can dispatch, and it can only run a preview.
     const probe = Number.isFinite(event.scheduledTime) && event.scheduledTime === Date.parse(env.PROBE_TRIGGER_AT);
     // A month/day Cron Trigger repeats annually. Match the full UTC instant for a one-time run.
-    if (event.cron !== dailyCron && !probe && event.scheduledTime !== Date.parse(env.ONE_TIME_TRIGGER_AT)) return;
+    if (!dailyCrons.has(event.cron) && !probe && event.scheduledTime !== Date.parse(env.ONE_TIME_TRIGGER_AT)) return;
 
     const token = env.GITHUB_DISPATCH_TOKEN;
     if (!token) throw new Error("Configure the GITHUB_DISPATCH_TOKEN Worker secret");

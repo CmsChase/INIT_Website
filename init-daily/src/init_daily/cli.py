@@ -97,6 +97,8 @@ def execute(args) -> int:
         if summary:
             with open(summary, "a", encoding="utf-8") as stream:
                 stream.write(f"## INIT:// Daily\n\nStatus: **{report['status']}** · Stories: {report['stories']}\n\n")
+                if report.get("briefing_type") == "no_update":
+                    stream.write("Daily quiet-day check-in prepared; no filler or repeated news.\n\n")
                 if "scheduled_for" in report:
                     stream.write(f"Scheduled delivery: {report['scheduled_for']} · Pipeline start offset: "
                                  f"{report['schedule_start_offset_seconds']:+d} seconds\n\n")
@@ -114,7 +116,7 @@ def execute(args) -> int:
                                  f"HTTP requests: {checks['http_requests']}. "
                                  f"Withholding reasons: `{json.dumps(checks['withheld_codes'])}`.\n\n")
                 stream.write((settings.output_dir / "briefing.md").read_text(encoding="utf-8"))
-        if args.publish and report["status"] == "insufficient_verified_news":
+        if args.publish and report["status"] in {"insufficient_verified_news", "processing_unavailable"}:
             log.error("Publishing blocked: no adequate verified briefing. See the uploaded run.json; Discord was not contacted.")
             return 2
     return 0

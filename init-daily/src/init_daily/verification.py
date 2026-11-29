@@ -11,7 +11,7 @@ from urllib.parse import urljoin, urlsplit
 import httpx
 
 from .config import Settings
-from .editorial import ACCESS_CHANGE, assess, companies
+from .editorial import ACCESS_CHANGE, LEGAL_EVENT, assess, companies, review_eligible
 from .models import Article, Story, canonical_url, is_research, trusted_url
 from .news_index import _Index, changelog_entries
 from .ranking import RELEVANCE, fallback_story, score
@@ -327,11 +327,17 @@ def current_excerpt(story: Story, blocks: list[str]) -> tuple[str, list[str], di
     topic = _words(original) | _words(story.article.title) | _words(blocks[0])
     old_quantity = bool(QUANTITY.search(original))
     financial = bool(re.search(r"\b(?:financial results|earnings)\b", story.article.title, re.I))
+    legal = bool(re.search(LEGAL_EVENT, story.article.title, re.I))
     for index, block in enumerate(blocks):
         if re.search(r"\bknows how this goes\b|^(?:Imagine|Picture this)\b", block, re.I):
             continue
         sentences = _sentences(block)
         spans = sentences + [" ".join(sentences[i:i + 2]) for i in range(len(sentences) - 1)]
+        if legal:
+            # A long "After ... , Company has filed ..." lead can contain a
+            # complete short main clause. Keep that exact clause and all its tail.
+            spans += [s[m.end():] for s in sentences for m in re.finditer(
+                r",\s+(?=[A-Z][\w.’'-]*\s+(?:has|have|filed|sued|agreed|settled|will|is)\b)", s)]
         for sentence in spans:
             financial_metric = financial and bool(re.search(r"\b(?:revenue|earnings|profit|cash flow)\b", sentence, re.I))
             # A complete non-availability statement can retain words such as
@@ -353,6 +359,9 @@ def current_excerpt(story: Story, blocks: list[str]) -> tuple[str, list[str], di
             priority += 4 if capability else 0
             priority += 10 if old_quantity and QUANTITY.search(quote) else 0
             priority += (4 + 8 / (index + 1)) if financial_metric else 0
+            if legal:
+                priority += 16 if re.search(r"\b(?:file[ds]?|countersuit|settle[ds]?|ruled|ordered)\b", quote, re.I) else 0
+                priority += 6 if re.search(r"\b(?:accuses?|alleges?)\b", quote, re.I) else 0
             candidates.append((priority, quote))
     if not candidates:
         raise VerificationError("no_safe_current_excerpt")
@@ -397,7 +406,8 @@ def verify_selected(stories: list[Story], settings: Settings, client: httpx.Clie
         try:
             # Replacements must meet the same impact threshold as the shortlist;
             # a readable first-party interview is not a substitute for news.
-            if assess(article, now).score < settings.min_score:
+            editorial_review = (story.mode == "deepseek" and settings.editorial_review_slots > 0 and review_eligible(article, now))
+            if assess(article, now).score < settings.min_score and not editorial_review:
                 raise VerificationError("editorial_below_threshold")
             reporting = False
             if primary_publisher:
@@ -465,7 +475,9 @@ def verify_selected(stories: list[Story], settings: Settings, client: httpx.Clie
             elif details.get("operational_scope_retained"):
                 why = "Check whether supply disruptions could change hardware availability, regional access, or infrastructure plans."
             if "major_corporate_development" in assess(article, now).signals:
-                if re.search(r"\b(?:ipo|initial public offering|funding round)\b", title, re.I):
+                if re.search(LEGAL_EVENT, title, re.I):
+                    why = "Watch how the dispute could affect competition, partnerships, hiring, or product plans; distinguish allegations from court findings."
+                elif re.search(r"\b(?:ipo|initial public offering|funding round)\b", title, re.I):
                     why = "Watch how new capital and public-market scrutiny could affect the company's AI investment, roadmap, and commercial commitments."
                 elif re.search(r"\b(?:financial results|earnings)\b", title, re.I):
                     why = "Watch whether the results change expectations for AI infrastructure demand and the company's ability to sustain its roadmap."
@@ -489,7 +501,7 @@ def verify_selected(stories: list[Story], settings: Settings, client: httpx.Clie
                           evidence_method=method, topic_match="headline" if title_match else "explicit_link_and_body",
                           evidence_url=OPENAI_CHANGELOG if method == "dated_official_api_changelog" else url,
                           evidence_quotes=quotes, summary_replaced=summary != story.summary,
-                          editorial_rechecked=True, **details)
+                          editorial_rechecked=True, ai_editorial_review=assess(article, now).score < settings.min_score, **details)
             if not reporting:
                 record.update(primary_url=url, primary_source=issuer, primary_headline=title)
         except (VerificationError, UnicodeError) as exc:

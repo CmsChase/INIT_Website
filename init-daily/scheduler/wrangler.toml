@@ -6,8 +6,8 @@ preview_urls = false
 keep_vars = true
 
 [triggers]
-# Cloudflare schedules in UTC. Prepare at 09:05 GMT+8 for delivery at 09:15.
-crons = ["5 1 * * *"]
+# UTC: prepare at 09:05 GMT+8 for delivery at 09:15; recover at 09:25 if needed.
+crons = ["5 1 * * *", "25 1 * * *"]
 
 [observability]
 enabled = true

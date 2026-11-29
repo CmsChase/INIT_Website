@@ -458,6 +458,18 @@ class GitHistoryTests(unittest.TestCase):
             self.assertEqual(shortlist([article], confirmed.previous_stories(), settings, NOW), [])
             with self.assertRaises(HistoryError):
                 confirmed.reserve("2026-11-11", [story], {"content": "duplicate"})
+            # Quiet-day deliveries have no stories but must survive fresh runners
+            # and block the same date just like a normal confirmed briefing.
+            quiet_id = confirmed.reserve("2026-11-12", [], {"content": "No new qualifying updates"})
+            confirmed.resolve(quiet_id, "sent", "123456790")
+            fourth_runner = root / "fourth-runner"
+            git("clone", "--branch", "main", remote, fourth_runner)
+            quiet_confirmed = GitHistory(fourth_runner)
+            self.assertTrue(quiet_confirmed.sent_on("2026-11-12"))
+            self.assertFalse(quiet_confirmed.pending)
+            self.assertEqual(len(quiet_confirmed.previous_stories()), 1)
+            with self.assertRaises(HistoryError):
+                quiet_confirmed.reserve("2026-11-12", [], {"content": "duplicate check-in"})
             self.assertEqual(git("rev-parse", "HEAD", cwd=repo), original_head)
             self.assertEqual(git("status", "--porcelain", cwd=repo), "")
             self.assertEqual(git("status", "--porcelain", cwd=next_runner), "")

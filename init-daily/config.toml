@@ -9,6 +9,10 @@ max_per_source = 5
 max_research_stories = 1
 candidate_limit = 20
 min_score = 7.0
+# A bounded review pool prevents keyword scoring from hiding unfamiliar industry events.
+editorial_review_slots = 4
+# One dated check-in when healthy collection produces no qualifying new stories.
+publish_quiet_day_status = true
 history_path = ".state/history.json"
 output_dir = "output"
 
