@@ -1163,6 +1163,69 @@
       },
       "message_id": "1576197441395630123",
       "resolved_at": "2026-11-28T11:25:54.478895+00:00"
+    },
+    {
+      "id": "8921713f-594b-4398-b0be-472982f22d76",
+      "date": "2026-11-29",
+      "status": "pending",
+      "created_at": "2026-11-29T06:39:51.964429+00:00",
+      "stories": [
+        {
+          "id": "7c875fdd7738d5e8023f734f",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "primary_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+        },
+        {
+          "id": "e51b021662e92d608165a6d2",
+          "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+          "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+          "primary_url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+        }
+      ],
+      "payload_sha256": "a466b6c9ada0dee596eae446d5ee016188b019e8dd14b0c04094ebcc342191a1",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-11-29\n2 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+            "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+            "description": "TechCrunch AI reports: OpenAI has fired back with a countersuit of its own.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Watch how the dispute could affect competition, partnerships, hiring, or product plans; distinguish allegations from court findings.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-11-28"
+            }
+          },
+          {
+            "title": "02 / Report: 42 state AGs are trying to stop Character.AI from selling users’ chats",
+            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+            "description": "The Verge AI reports: A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-11-26"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
