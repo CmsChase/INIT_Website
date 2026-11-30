@@ -1228,6 +1228,39 @@
       },
       "message_id": "1576487850101186632",
       "resolved_at": "2026-11-29T06:39:53.442293+00:00"
+    },
+    {
+      "id": "23bd048f-19f2-444f-980d-812cf28fe840",
+      "date": "2026-11-30",
+      "status": "pending",
+      "created_at": "2026-11-30T01:15:00.000297+00:00",
+      "stories": [],
+      "payload_sha256": "8751808b05585f9d3b0297848d20ebb3f144b5926eb9def9c025ad0f95315a90",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-11-30\n-# Daily check-in",
+        "embeds": [
+          {
+            "title": "No new qualifying updates",
+            "color": 12120939,
+            "description": "No new stories met the briefing's selection checks in the sources checked. Previously covered stories are not repeated.",
+            "fields": [
+              {
+                "name": "Coverage",
+                "value": "18/18 configured sources checked · 72-hour selection window.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "INIT:// · Quiet-day check-in"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
