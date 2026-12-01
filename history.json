@@ -1263,6 +1263,91 @@
       },
       "message_id": "1576768484837294081",
       "resolved_at": "2026-11-30T01:15:01.907987+00:00"
+    },
+    {
+      "id": "ea912d0d-f70a-49af-879f-0034767fca98",
+      "date": "2026-12-01",
+      "status": "pending",
+      "created_at": "2026-12-01T01:15:00.000214+00:00",
+      "stories": [
+        {
+          "id": "9620196298da103ed44d7373",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+          "primary_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "id": "2e598992e77a1b9f2b8c981f",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "primary_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+        },
+        {
+          "id": "54a6b1ee0a681794208c5ac2",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+          "primary_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        }
+      ],
+      "payload_sha256": "d0430fafe32cd722bc388c470216e850d179d69628516864d7b879a194f7781c",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-01\n3 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+            "description": "“Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” said Jensen Huang, President and CEO of NVIDIA.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Changes in governance or export policy could affect where AI hardware is sold and how teams plan infrastructure.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "NVIDIA Newsroom · 2026-11-30"
+            }
+          },
+          {
+            "title": "02 / We're rolling out a new model training control for Search Services History.",
+            "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+            "description": "We’re introducing a new setting that gives you more granular control over your data.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Compare how access, pricing, and capabilities could change what individuals and small teams can build.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Google AI · 2026-11-30"
+            }
+          },
+          {
+            "title": "03 / NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+            "description": "Crusoe, Highrise AI, Nebius and SDS AI are deploying AI factories in Israel with more than 200,000 NVIDIA GPUs, coming online in phases through 2030.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "NVIDIA Newsroom · 2026-11-30"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
