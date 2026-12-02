@@ -1350,6 +1350,135 @@
       },
       "message_id": "1577130871780016301",
       "resolved_at": "2026-12-01T01:15:01.732876+00:00"
+    },
+    {
+      "id": "5b478121-80a5-4b2b-985c-0725bed1b259",
+      "date": "2026-12-02",
+      "status": "pending",
+      "created_at": "2026-12-02T01:15:00.000289+00:00",
+      "stories": [
+        {
+          "id": "0578a492dd719d53474689d4",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "primary_url": "https://openai.com/index/openai-aws-reinvent-2026"
+        },
+        {
+          "id": "ebd0cfe65adb5a4c41385e2e",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "primary_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
+        },
+        {
+          "id": "26b6a1d268d925a2be1a2bd3",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "primary_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+        },
+        {
+          "id": "1c8a7979f7d76820afc09da9",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+          "primary_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "id": "d626a3e2ee5d3dea4730ac17",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
+          "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+          "primary_url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc"
+        }
+      ],
+      "payload_sha256": "a76d85023dc643ce17289e22e0d5e35042ce31b28bf3ae5385ea4313aa54c8ea",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-02\n5 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / OpenAI and AWS expand partnership at re:Invent",
+            "url": "https://openai.com/index/openai-aws-reinvent-2026",
+            "description": "In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Watch how this development could affect competition, distribution, and access to AI for individuals and small teams.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-01"
+            }
+          },
+          {
+            "title": "02 / NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+            "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+            "description": "At launch, Ergo is supported in open source inference engines like vLLM and SGLang, and can run on NVIDIA GPU-powered instances.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider which tasks this could automate and where human oversight would still be needed.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "NVIDIA · 2026-12-01"
+            }
+          },
+          {
+            "title": "03 / Report: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+            "description": "TechCrunch AI reports: Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model. Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-01"
+            }
+          },
+          {
+            "title": "04 / NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+            "description": "The platform helps expand computing capacity to orbit and turn satellite data into insights about Earth that support disaster response, climate monitoring and geospatial research.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "NVIDIA Newsroom · 2026-12-01"
+            }
+          },
+          {
+            "title": "05 / NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+            "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
+            "description": "With a cluster of eight DGX Spark systems, users can run ultralarge models such as Muse Spark Open for a completely local, frontier-class experience.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider which tasks this could automate and where human oversight would still be needed.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "NVIDIA · 2026-12-01"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
