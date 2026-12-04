@@ -1590,6 +1590,113 @@
       },
       "message_id": "1577855650715803674",
       "resolved_at": "2026-12-03T01:15:04.769048+00:00"
+    },
+    {
+      "id": "8ed450a6-5821-4eee-ba5a-48d712e453fe",
+      "date": "2026-12-04",
+      "status": "pending",
+      "created_at": "2026-12-04T01:28:12.659606+00:00",
+      "stories": [
+        {
+          "id": "d0f803352d4b5c46ae6ab554",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "primary_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
+        },
+        {
+          "id": "dc589743ac39496863eb666f",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "id": "47c21b4c33ee9ca78e1e8a94",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+          "primary_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025"
+        },
+        {
+          "id": "4346a676d698d15a2edc9f10",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+        }
+      ],
+      "payload_sha256": "cf2b694fb28db2bd414b0f76cbdd0397d8538f969a3d6367067fd747d64aa97e",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-04\n4 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: OpenAI rolls out Dots agent to ChatGPT Plus",
+            "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+            "description": "TechCrunch AI reports: Users in the European Economic Area (EEA), the U.K., and Switzerland will also be able to use Dots, the company said.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-02"
+            }
+          },
+          {
+            "title": "02 / Report: Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+            "description": "The Verge AI reports: AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-03"
+            }
+          },
+          {
+            "title": "03 / Report: Huang explains why Nvidia banned Megaspeed in June 2025",
+            "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+            "description": "TechCrunch AI reports: Megaspeed is at the center of an investigation into whether CEO Jensen Huang had knowledge of chip diversion to China.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-03"
+            }
+          },
+          {
+            "title": "04 / Introducing mid-conversation instructions in the Gemini API",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+            "description": "This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider whether this could reduce the time or cost of turning an idea into a working product.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Google AI · 2026-12-03"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
