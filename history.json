@@ -1699,6 +1699,69 @@
       },
       "message_id": "1578221359673254094",
       "resolved_at": "2026-12-04T01:28:14.303740+00:00"
+    },
+    {
+      "id": "730ae8aa-1f38-4a4b-b9cc-404c52ffaa52",
+      "date": "2026-12-05",
+      "status": "pending",
+      "created_at": "2026-12-05T01:15:00.000306+00:00",
+      "stories": [
+        {
+          "id": "7dd96501f27b5a89d487bc23",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "title": "Expanding AI access for California’s public servants",
+          "primary_url": "https://openai.com/index/expanding-ai-access-california-government"
+        },
+        {
+          "id": "94bcc8641b1b8f6ddf04f86b",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ],
+      "payload_sha256": "91637aeaef03ac335f7fa9e7fa76591a000e92622f68eaf09840772a1f23e812",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-05\n2 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Expanding AI access for California’s public servants",
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "description": "Under this new agreement, California’s state and local agencies can start with the needs of their own communities.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-04"
+            }
+          },
+          {
+            "title": "02 / Report: OpenAI slapped with a human rights complaint over its climate pollution",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+            "description": "The Verge AI reports: AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-03"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
