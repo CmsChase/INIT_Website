@@ -2046,6 +2046,135 @@
       },
       "message_id": "1580029974512013459",
       "resolved_at": "2026-12-09T01:15:01.991548+00:00"
+    },
+    {
+      "id": "e9a7826f-82d7-4060-8c99-a4d74688a03c",
+      "date": "2026-12-10",
+      "status": "pending",
+      "created_at": "2026-12-10T01:15:00.000298+00:00",
+      "stories": [
+        {
+          "id": "350212382b110585890bb191",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
+          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories"
+        },
+        {
+          "id": "9aaa3714ce73d7126d38cbb6",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "primary_url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        },
+        {
+          "id": "4016d3819469a581b07de05e",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "title": "Scaling the Gemini agent for every business",
+          "primary_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+        },
+        {
+          "id": "1e8021788ceb06ab3ed4ace8",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "primary_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
+        },
+        {
+          "id": "c1892ef1eaabffa514c45764",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "primary_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        }
+      ],
+      "payload_sha256": "33ce41c7f486f576777c44c51594e196d657c68c1050c55b57517308d7f10a57",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-10\n5 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: New York Times sues SpaceX to stop Grok from stealing news in real time",
+            "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
+            "description": "Ars Technica AI reports: Access: While it remains undisclosed how much Amazon paid to access NYT articles for training",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Watch how the dispute could affect competition, partnerships, hiring, or product plans; distinguish allegations from court findings.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Ars Technica AI · reporting · 2026-12-08"
+            }
+          },
+          {
+            "title": "02 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+            "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+            "description": "We’re evaluating how these new protections can help us intervene in different ways to reduce potentially harmful exchanges.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Watch how this development could affect competition, distribution, and access to AI for individuals and small teams.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-09"
+            }
+          },
+          {
+            "title": "03 / Scaling the Gemini agent for every business",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+            "description": "Access: They run on your behalf, access only the systems and data you grant them, and interact exclusively with you.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "cloud.google.com · 2026-12-09"
+            }
+          },
+          {
+            "title": "04 / Report: As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+            "description": "TechCrunch AI reports: Google, Anthropic, and OpenAI also now offer consumer-facing agents, with Dots , Duet , and, as of today’s launch, Google minis , respectively.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider which tasks this could automate and where human oversight would still be needed.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-09"
+            }
+          },
+          {
+            "title": "05 / Report: DOJ links Megaspeed to alleged Nvidia chip smuggling",
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+            "description": "The Verge AI reports: Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-08"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
