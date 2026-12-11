@@ -2177,6 +2177,135 @@
       },
       "message_id": "1580392363036254228",
       "resolved_at": "2026-12-10T01:15:02.308720+00:00"
+    },
+    {
+      "id": "4ce982b1-6ba7-48bd-bde1-7153a1811ced",
+      "date": "2026-12-11",
+      "status": "pending",
+      "created_at": "2026-12-11T01:15:00.000247+00:00",
+      "stories": [
+        {
+          "id": "6d1c9701f922fad143d07c5c",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+          "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+          "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app"
+        },
+        {
+          "id": "f87567f9e04323975dfe16b0",
+          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+          "title": "Raising the bar on quality in Gemini Notebook",
+          "primary_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook"
+        },
+        {
+          "id": "b9382a098cc3bf6a4ce4f2c8",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "primary_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "id": "944250dbde8e603217c37392",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "primary_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support"
+        },
+        {
+          "id": "a4ab80caa1af117ae492982b",
+          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+          "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+          "primary_url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says"
+        }
+      ],
+      "payload_sha256": "2cab609b0dec35f342b01990147acce26b620439704d4e120d5e3baccd4a761c",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-11\n5 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+            "description": "Access: rolling out in Gemini … All Gemini users 18 and older have access to Nano Banana 3, though limits vary depending on your subscription.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Google AI · 2026-12-08"
+            }
+          },
+          {
+            "title": "02 / Raising the bar on quality in Gemini Notebook",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
+            "description": "Access: These updates are led by our latest Gemini 4 reasoning models, which are now available to all Google AI subscribers.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Google AI · 2026-12-10"
+            }
+          },
+          {
+            "title": "03 / Report: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+            "description": "The Verge AI reports: Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-10"
+            }
+          },
+          {
+            "title": "04 / Report: Instinct brings its AI agent to Google Messages with RCS support",
+            "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+            "description": "TechCrunch AI reports: The expansion means Instinct can take advantage of RCS features",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider which tasks this could automate and where human oversight would still be needed.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-10"
+            }
+          },
+          {
+            "title": "05 / Report: Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+            "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+            "description": "Ars Technica AI reports: Hardware vendors are still trying to prove that AI and AI-centric gadgets can bring tangible benefits and aren’t just a flashy, if not intrusive, trend.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Ars Technica AI · reporting · 2026-12-10"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
