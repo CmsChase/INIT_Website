@@ -2373,6 +2373,47 @@
       },
       "message_id": "1581117142559105118",
       "resolved_at": "2026-12-12T01:15:03.217827+00:00"
+    },
+    {
+      "id": "fa0bbb95-6a90-4c23-ac79-1d656a2d3f60",
+      "date": "2026-12-13",
+      "status": "pending",
+      "created_at": "2026-12-13T14:26:18.596487+00:00",
+      "stories": [
+        {
+          "id": "9d5126d864ba81b80001584e",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "primary_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        }
+      ],
+      "payload_sha256": "a9e910d23d9fc14c42a7c60f0ea4963bc63d02b8f5cf1387608ff4947d5ccb06",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-13\n1 signal for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+            "description": "The Verge AI reports: Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-10"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
