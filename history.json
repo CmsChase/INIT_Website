@@ -2416,6 +2416,69 @@
       },
       "message_id": "1581678667753332747",
       "resolved_at": "2026-12-13T14:26:21.525456+00:00"
+    },
+    {
+      "id": "3e757fcc-44f2-475a-8bfb-8b195581d132",
+      "date": "2026-12-14",
+      "status": "pending",
+      "created_at": "2026-12-14T15:37:30.943740+00:00",
+      "stories": [
+        {
+          "id": "34e3f7bbc21577ad158e3541",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+          "primary_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "id": "3c0dfe4adc743ad6f4f727fe",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "primary_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+        }
+      ],
+      "payload_sha256": "7ace62eec26fef7cb732bf54314851a4cad03298ca8106d89bb0d54cedf1d304",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-14\n2 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+            "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+            "description": "The Verge AI reports: Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-14"
+            }
+          },
+          {
+            "title": "02 / Report: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+            "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+            "description": "TechCrunch AI reports: Both Wang and Weinberg agree that AI labs shouldn’t be trying to reach RSI until top experts are confident that it can be done safely.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-12"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
