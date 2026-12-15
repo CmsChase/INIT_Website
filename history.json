@@ -2481,6 +2481,113 @@
       },
       "message_id": "1582058974772203705",
       "resolved_at": "2026-12-14T15:37:34.638059+00:00"
+    },
+    {
+      "id": "1d0bb24b-9005-4507-abd2-69213b2e2e66",
+      "date": "2026-12-15",
+      "status": "pending",
+      "created_at": "2026-12-15T01:15:00.000316+00:00",
+      "stories": [
+        {
+          "id": "85466cb5fb9f1a028b4872b1",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+          "title": "The biggest upgrade to Gemini Live yet",
+          "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent"
+        },
+        {
+          "id": "2c8bc515745677214090b98b",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+          "title": "Meet the new Gemini agent, built to stay steps ahead",
+          "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent"
+        },
+        {
+          "id": "b51abb30b89b27d7dfcf070b",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "title": "The redesigned Apple Health app is now available",
+          "primary_url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available"
+        },
+        {
+          "id": "2ee69351b67c683479d9b984",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "primary_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+        }
+      ],
+      "payload_sha256": "e5508e666f5e97183593bf6c66aed6a79dcdeb3ecef2f2579acca925bb183127",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-15\n4 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / The biggest upgrade to Gemini Live yet",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+            "description": "More people are turning to voice to think through their day, brainstorm ideas, and tackle everyday errands hands-free. In the last six months",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Google AI · 2026-12-14"
+            }
+          },
+          {
+            "title": "02 / Meet the new Gemini agent, built to stay steps ahead",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+            "description": "Access: Google Pay capabilities only available in the U.S.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Google AI · 2026-12-14"
+            }
+          },
+          {
+            "title": "03 / The redesigned Apple Health app is now available",
+            "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available",
+            "description": "Use of these features is subject to Apple Intelligence terms and conditions. Learn more at support.apple.com/148587 .",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "\\[link omitted\\] · 2026-12-14"
+            }
+          },
+          {
+            "title": "04 / Report: OpenAI’s Skydive offers high-speed voice-controlled computer use",
+            "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+            "description": "TechCrunch AI reports: Skydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-14"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
