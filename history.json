@@ -2677,6 +2677,47 @@
       },
       "message_id": "1582566689780924500",
       "resolved_at": "2026-12-16T01:15:03.103495+00:00"
+    },
+    {
+      "id": "2ec09860-87de-4a9a-971f-94c4b9695dc8",
+      "date": "2026-12-17",
+      "status": "pending",
+      "created_at": "2026-12-17T01:15:00.000258+00:00",
+      "stories": [
+        {
+          "id": "c1097af6ccd6cbaebd0c2487",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "primary_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
+        }
+      ],
+      "payload_sha256": "c3d55afe0f1835d7c123887ecba19a2d583560dd9d48e4764d946db93f89089b",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-17\n1 signal for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: Cognition acquires Zellic, its second cyber acquisition in as many months",
+            "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+            "description": "TechCrunch AI reports: Cognition, maker of the AI coding agent Devin, has acquired another startup as it builds out its cybersecurity offerings. On Wednesday",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Watch how this development could affect competition, distribution, and access to AI for individuals and small teams.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-16"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
