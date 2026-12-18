@@ -2720,6 +2720,113 @@
       },
       "message_id": "1582929077734473780",
       "resolved_at": "2026-12-17T01:15:02.214897+00:00"
+    },
+    {
+      "id": "2d71a8db-6ed5-4f27-8fae-2c629931b78a",
+      "date": "2026-12-18",
+      "status": "pending",
+      "created_at": "2026-12-18T01:15:00.000267+00:00",
+      "stories": [
+        {
+          "id": "699859a80f98f8df18d0871c",
+          "url": "https://www.anthropic.com/conjectures",
+          "title": "Claude Conjectures",
+          "primary_url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "id": "7229c1f3964c7c45827c5b38",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "primary_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says"
+        },
+        {
+          "id": "cd3547d0f3757a04673ffc29",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "primary_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year"
+        },
+        {
+          "id": "5ec085498076502e8abd2737",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "primary_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation"
+        }
+      ],
+      "payload_sha256": "82b3b8541d95a7c48be4c1cd4b677778b182a752c2f1ea7cc4b177accf4ef078",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-18\n4 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Claude Conjectures",
+            "url": "https://www.anthropic.com/conjectures",
+            "description": "Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Anthropic · 2026-12-17"
+            }
+          },
+          {
+            "title": "02 / Report: Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+            "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+            "description": "TechCrunch AI reports: The lawsuit , filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Watch how the dispute could affect competition, partnerships, hiring, or product plans; distinguish allegations from court findings.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-17"
+            }
+          },
+          {
+            "title": "03 / Report: Nvidia’s board told to testify publicly about chip smuggling next year",
+            "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+            "description": "TechCrunch AI reports: Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-17"
+            }
+          },
+          {
+            "title": "04 / Report: Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+            "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+            "description": "TechCrunch AI reports: Amid this, Y Combinator-backed hardware startup, Pocket, says it has sold more than 600,000 devices, almost five times the number it shared in June .",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider which tasks this could automate and where human oversight would still be needed.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-17"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
