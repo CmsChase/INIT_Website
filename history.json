@@ -2829,6 +2829,91 @@
       },
       "message_id": "1583291465063469211",
       "resolved_at": "2026-12-18T01:15:02.774615+00:00"
+    },
+    {
+      "id": "4058905d-8e0a-460f-bd1e-722c9a09fdaf",
+      "date": "2026-12-19",
+      "status": "pending",
+      "created_at": "2026-12-19T01:15:00.000317+00:00",
+      "stories": [
+        {
+          "id": "bbc9f70e777a5d3f8d061114",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "title": "Introducing Gemini Helium",
+          "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+        },
+        {
+          "id": "59a3bc9939b05d6be576fd5b",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "Introducing GPT‑Live‑1.2 with full-duplex video",
+          "primary_url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "id": "4f5141162926b6560ce46489",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "primary_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+        }
+      ],
+      "payload_sha256": "3e86aca16cf7fe102a731306affbb8f9b7a565cb17181a1425456afcf9a5f511",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-19\n3 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Introducing Gemini Helium",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+            "description": "Access: for eligible business subscriptions",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider where automated code review could save time; check plan eligibility, beta limits, and approval policies before enabling it.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Google AI · 2026-12-18"
+            }
+          },
+          {
+            "title": "02 / Introducing GPT‑Live‑1.2 with full-duplex video",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "description": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-18"
+            }
+          },
+          {
+            "title": "03 / Report: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+            "description": "TechCrunch AI reports: The organization has introduced Just the Links , a browser extension that lets users turn off AI summaries on both Google and Bing.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-18"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
