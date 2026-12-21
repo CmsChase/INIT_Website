@@ -2959,6 +2959,91 @@
       },
       "message_id": "1584016240572108872",
       "resolved_at": "2026-12-20T01:15:01.816898+00:00"
+    },
+    {
+      "id": "d1e5912f-6cb9-495d-b1df-02e493f40f08",
+      "date": "2026-12-21",
+      "status": "pending",
+      "created_at": "2026-12-21T01:15:00.000281+00:00",
+      "stories": [
+        {
+          "id": "8eb530568dbecf8eab5cd348",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
+        {
+          "id": "a6e5a764e5dc6f4a235d5d4d",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "title": "Meet Skydive",
+          "primary_url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "id": "fa60cc525b0186adad5bcebe",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "primary_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
+        }
+      ],
+      "payload_sha256": "c28473a85931716f74e07df9b15cff6bd80806bd1e366914fcf692fee643d9a1",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-21\n3 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+            "description": "The Verge AI reports: AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-20"
+            }
+          },
+          {
+            "title": "02 / Meet Skydive",
+            "url": "https://openai.com/index/meet-skydive",
+            "description": "When using Skydive with your voice, you can perform any task on your computer just by talking to it.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-18"
+            }
+          },
+          {
+            "title": "03 / Report: Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+            "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+            "description": "TechCrunch AI reports: That said, industry-wide restrictions could allow Anthropic to keep its lead while slowing the pace of AI development.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-18"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
