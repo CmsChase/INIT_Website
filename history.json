@@ -3046,6 +3046,113 @@
       },
       "message_id": "1584378632371966096",
       "resolved_at": "2026-12-21T01:15:02.933781+00:00"
+    },
+    {
+      "id": "44d7ab8e-570a-4fc7-9c03-e00706e84abc",
+      "date": "2026-12-22",
+      "status": "pending",
+      "created_at": "2026-12-22T01:15:00.000292+00:00",
+      "stories": [
+        {
+          "id": "5685e97eef09b169923c7dd9",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+          "primary_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "id": "7bcfd617ed679f324479c874",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "primary_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        },
+        {
+          "id": "aa140ca0ac26bc4af93f69b1",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "primary_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "id": "03c0ca85acbc4827aca7e03e",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "primary_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system"
+        }
+      ],
+      "payload_sha256": "c2a9312b63e6ea03a6beb7563dfc9f9feb26a283afff0fb8e88235a131aea663",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-22\n4 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Claude Opus 5.6 and Claude Sonnet 5.6",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "description": "Access: rolling out in Claude … Researchers who require broader access can ask their organizations to apply to our Life Sciences Verification Program .",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "Anthropic · 2026-12-21"
+            }
+          },
+          {
+            "title": "02 / Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+            "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+            "description": "Access: We’re introducing private preview programs where participating organizations will work directly with OpenAI cybersecurity researchers, who can use our most capable internal models.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-21"
+            }
+          },
+          {
+            "title": "03 / Report: Nvidia scandal propels Congress to crack down on chip exports",
+            "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+            "description": "The Verge AI reports: Policy Close Policy Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Policy",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-21"
+            }
+          },
+          {
+            "title": "04 / Report: Earendil releases Pi Roam, an open source agentic operating system",
+            "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+            "description": "TechCrunch AI reports: Access: Wilson compares the opportunity to MongoDB, the database software that is available in both free and paid versions.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "TechCrunch AI · reporting · 2026-12-21"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
