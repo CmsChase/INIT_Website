@@ -3242,6 +3242,91 @@
       },
       "message_id": "1585103405045518471",
       "resolved_at": "2026-12-23T01:15:02.986686+00:00"
+    },
+    {
+      "id": "cfbee76b-390e-44c6-a4d5-ad79a988523c",
+      "date": "2026-12-24",
+      "status": "pending",
+      "created_at": "2026-12-24T01:15:00.000291+00:00",
+      "stories": [
+        {
+          "id": "80a48f888933360da5d01272",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+        },
+        {
+          "id": "485b3725f878d0a2ea3e616c",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra",
+          "primary_url": "https://openai.com/index/chatgpt-financial-services-updates"
+        },
+        {
+          "id": "446ffdd3202a17c57ae8693b",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "primary_url": "https://openai.com/index/gpt-ada-physics"
+        }
+      ],
+      "payload_sha256": "7a21432e0fd68d6ec236768a7971290fa8c6bf53f9340ca98ad9df7e94e27e53",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2026-12-24\n3 signals for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+            "description": "The Verge AI reports: AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-23"
+            }
+          },
+          {
+            "title": "02 / The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "description": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-22"
+            }
+          },
+          {
+            "title": "03 / GPT‑Ada helps physicists make progress on decades-old problems",
+            "url": "https://openai.com/index/gpt-ada-physics",
+            "description": "Accelerating scientific discovery is one of the most promising ways AI could benefit humanity.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "OpenAI · 2026-12-21"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
