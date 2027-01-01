@@ -3593,6 +3593,47 @@
       },
       "message_id": "1588002508557525124",
       "resolved_at": "2026-12-31T01:15:01.936709+00:00"
+    },
+    {
+      "id": "13735b79-4325-4964-bac7-0fdbd6a67773",
+      "date": "2027-01-01",
+      "status": "pending",
+      "created_at": "2027-01-01T01:15:00.000333+00:00",
+      "stories": [
+        {
+          "id": "d59403fd4f355a26146a132c",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        }
+      ],
+      "payload_sha256": "8a018808cebe9d6cd96a4060837992737c504611671da0af311f82ecf48079f7",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2027-01-01\n1 signal for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: Nvidia funded an explosion of AI companies — now it might leave them hanging",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+            "description": "The Verge AI reports: Access: For many neoclouds, “their only supplier is also a shareholder and a financer and everyone’s starting to play in each other’s space,” says Mattan Griffel",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Check eligibility and rollout scope before planning to use or recommend this capability.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2026-12-30"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
