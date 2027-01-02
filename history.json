@@ -3636,6 +3636,47 @@
       },
       "message_id": "1588364895148314752",
       "resolved_at": "2027-01-01T01:15:01.907946+00:00"
+    },
+    {
+      "id": "b45125c7-1368-4f5e-a24a-a6ec9592876f",
+      "date": "2027-01-02",
+      "status": "pending",
+      "created_at": "2027-01-02T01:15:00.000260+00:00",
+      "stories": [
+        {
+          "id": "84992e71ae9fb1443ab54672",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ],
+      "payload_sha256": "3efe4b8b9a8553a866591bceff89ef864478f5d7af75b59cb9f5461d694a3e19",
+      "payload": {
+        "username": "INIT Daily",
+        "content": "**INIT:// DAILY**  /  2027-01-02\n1 signal for people who build.\n-# Source excerpts · AI selection",
+        "embeds": [
+          {
+            "title": "01 / Report: Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "description": "The Verge AI reports: Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+            "color": 12120939,
+            "fields": [
+              {
+                "name": "Why it matters · editorial",
+                "value": "Consider how this could change access, competition, or trust in the AI tools people use and build with.",
+                "inline": false
+              }
+            ],
+            "footer": {
+              "text": "The Verge AI · reporting · 2027-01-01"
+            }
+          }
+        ],
+        "allowed_mentions": {
+          "parse": []
+        },
+        "flags": 4096
+      }
     }
   ]
 }
